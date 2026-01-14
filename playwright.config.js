@@ -16,10 +16,10 @@ module.exports = defineConfig({
     ['json', { outputFile: 'playwright-report/test-results.json' }]
   ],
   use: {
-    baseURL: 'http://localhost:3001',
-    trace: 'on-first-retry',
-    screenshot: 'only-on-failure',
-    video: 'retain-on-failure',
+    baseURL: 'http://localhost:3000',
+    trace: 'on',
+    screenshot: 'on',
+    video: 'on',
   },
 
   projects: [
@@ -30,9 +30,9 @@ module.exports = defineConfig({
   ],
 
   webServer: {
-    command: 'npm run dev -- -p 3001',
-    port: 3001,
-    reuseExistingServer: !process.env.CI,
+    command: 'npm run dev',
+    port: 3000,
+    reuseExistingServer: true,
     timeout: 120000,
   },
 });

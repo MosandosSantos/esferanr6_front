@@ -3,15 +3,15 @@
 import { useState, useEffect, useRef } from "react";
 import { RiMenu4Line, RiCloseLine, RiArrowRightUpLine } from "react-icons/ri";
 import { Link as ScrollLink } from "react-scroll";
+import Link from "next/link";
 
 const links = [
-  { name: "Home", path: "home" },
-  { name: "Sobre", path: "about" },
-  { name: "EsferaNR6", path: "services" },
-  { name: "Projetos", path: "projects" },
-  { name: "Condições", path: "option" },
-  { name: "Contato", path: "contact" },
-  { name: "Login", path: "login" },
+  { name: "Home", path: "home", isScroll: true },
+  { name: "Sobre", path: "about", isScroll: true },
+  { name: "EsferaNR6", path: "services", isScroll: true },
+  { name: "Projetos", path: "projects", isScroll: true },
+  { name: "Condições", path: "option", isScroll: true },
+  { name: "Contato", path: "contact", isScroll: true },
 ];
 
 const NavMobile = () => {
@@ -212,6 +212,22 @@ const NavMobile = () => {
               </li>
             ))}
           </ul>
+
+          {/* Login Button */}
+          <Link
+            href="/login"
+            className="group flex items-center justify-between bg-accent text-primary font-bold uppercase text-sm tracking-widest
+            px-4 py-3 rounded shadow-md hover:bg-accent/90 transition-all mb-4 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-primary"
+            onClick={closeMenu}
+            data-testid="mobile-menu-login"
+            tabIndex={isOpen ? 0 : -1}
+            aria-label="Login"
+          >
+            Login
+            <div className="w-10 h-10 bg-primary ml-2 flex items-center justify-center rounded">
+              <RiArrowRightUpLine className="text-white text-xl group-hover:rotate-45 transition-all duration-200" />
+            </div>
+          </Link>
 
           {/* CTA Button */}
           <button

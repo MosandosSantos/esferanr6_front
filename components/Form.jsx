@@ -23,14 +23,14 @@ const Form = () => {
                   <SelectItem value="auto">Automação de Processos</SelectItem>
                   <SelectItem value="dados">Análise de Dados</SelectItem>
                   <SelectItem value="dese">Desenvolvimento de Sistemas</SelectItem>
-                  <SelectItem value="land">Criação de Páginase</SelectItem>
+                  <SelectItem value="land">Criação de Páginas</SelectItem>
               </SelectGroup>
             </SelectContent>
           </Select>
         </div>
       </div>
       <div className="flex flex-col gap-6">
-      <Textarea className="h-[180px] resize-nome rounded-none" placeholder="Entre com sua mensagem" rows={4} />
+      <Textarea className="h-[180px] resize-none rounded-none" placeholder="Entre com sua mensagem" rows={4} />
       
         <Button text="Enviar mensagem" />
       </div>

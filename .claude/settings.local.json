@@ -14,7 +14,17 @@
       "Bash(cmd.exe /c \"timeout /t 5 /nobreak >nul && rd /s /q node_modules && del /f /q package-lock.json && npm install\")",
       "Bash(timeout 180 npm install:*)",
       "Bash(npm run dev:*)",
-      "Bash(rm:*)"
+      "Bash(rm:*)",
+      "Bash(git push:*)",
+      "Bash(timeout:*)",
+      "Bash(curl:*)",
+      "Bash(npm audit:*)",
+      "Bash(powershell.exe -Command \"Stop-Process -Id 4676 -Force\")",
+      "Bash(powershell.exe:*)",
+      "Bash(npx playwright test:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(dir:*)"
     ],
     "deny": [],
     "ask": []

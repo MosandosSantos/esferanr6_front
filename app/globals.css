@@ -12,12 +12,12 @@ h3,
 h4,
 h5,
 h6 {
-  @apply font-primary text-primary; 
+  @apply font-primary text-primary;
 }
 
 .h1 {
   @apply text-[40px]  xl:text-[54px] uppercase font-black leading-[1.1];
-  
+
 }
 
 .h2 {
@@ -30,6 +30,156 @@ h6 {
 
 .h4 {
   @apply text-2xl font-semibold;
+}
+
+/* Dashboard Custom Styles */
+.dashboard-card {
+  @apply bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-200;
+}
+
+/* Custom scrollbar for dashboard */
+.dashboard-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dashboard-scroll::-webkit-scrollbar-track {
+  @apply bg-gray-100 rounded-full;
+}
+
+.dashboard-scroll::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full hover:bg-gray-400;
+}
+
+/* Smooth transitions for dashboard elements */
+.dashboard-transition {
+  @apply transition-all duration-300 ease-in-out;
+}
+
+/* Stats Cards */
+.stats-card {
+  @apply bg-white p-4 rounded-xl shadow-sm hover:shadow-md transition-all;
+}
+
+.stats-card-accent {
+  @apply stats-card border-l-4 border-accent;
+}
+
+.stats-card-green {
+  @apply stats-card border-l-4 border-green-500;
+}
+
+.stats-card-blue {
+  @apply stats-card border-l-4 border-blue-500;
+}
+
+.stats-label {
+  @apply text-sm text-gray-500 font-medium;
+}
+
+.stats-value {
+  @apply text-2xl font-bold text-gray-800;
+}
+
+/* Page Headers */
+.page-title {
+  @apply text-3xl font-black text-gray-900 mb-2;
+}
+
+.page-subtitle {
+  @apply text-gray-600 font-medium;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply bg-accent text-gray-900 font-semibold px-5 py-2 rounded-lg hover:bg-accent/90 shadow-sm hover:shadow-md transition-all;
+}
+
+.btn-secondary {
+  @apply bg-gray-800 text-white font-semibold px-5 py-2 rounded-lg hover:bg-gray-900 shadow-sm hover:shadow-md transition-all;
+}
+
+.btn-pagination {
+  @apply px-3 py-1 text-sm rounded-md bg-gray-100 hover:bg-gray-200 text-gray-700 transition-colors;
+}
+
+.btn-pagination-active {
+  @apply px-3 py-1 text-sm rounded-md bg-accent text-gray-900 font-semibold shadow-sm;
+}
+
+/* Action Buttons */
+.action-btn {
+  @apply p-2 rounded-full shadow-sm transition-all hover:scale-110;
+}
+
+.action-btn-view {
+  @apply action-btn bg-blue-50 text-blue-600 hover:bg-blue-100;
+}
+
+.action-btn-edit {
+  @apply action-btn bg-yellow-50 text-yellow-600 hover:bg-yellow-100;
+}
+
+.action-btn-delete {
+  @apply action-btn bg-red-50 text-red-600 hover:bg-red-100;
+}
+
+.action-btn-report {
+  @apply action-btn bg-purple-50 text-purple-600 hover:bg-purple-100;
+}
+
+/* Tables */
+.table-container {
+  @apply overflow-x-auto bg-white rounded-xl shadow-sm border border-gray-100;
+}
+
+.table-header {
+  @apply bg-accent/10 border-b-4 border-accent;
+}
+
+.table-th {
+  @apply px-6 py-3 text-left text-xs font-bold text-gray-700 uppercase tracking-wide;
+}
+
+.table-th-center {
+  @apply px-6 py-3 text-center text-xs font-bold text-gray-700 uppercase tracking-wide;
+}
+
+.table-row-even {
+  @apply bg-gray-50 hover:bg-accent/5 transition-all;
+}
+
+.table-row-odd {
+  @apply bg-white hover:bg-accent/5 transition-all;
+}
+
+.table-td {
+  @apply px-6 py-4 text-gray-600;
+}
+
+.table-td-bold {
+  @apply px-6 py-4 font-medium text-gray-800;
+}
+
+.table-td-center {
+  @apply px-6 py-4 text-center;
+}
+
+/* Status Indicators */
+.status-indicator {
+  @apply inline-block w-5 h-5 rounded-full border-2;
+}
+
+.status-ok {
+  @apply status-indicator bg-gradient-to-br from-green-400/85 to-green-600/85 border-green-500;
+}
+
+.status-warning {
+  @apply status-indicator bg-gradient-to-br from-yellow-400/85 to-yellow-600/85 border-yellow-500;
+}
+
+.status-error {
+  @apply status-indicator bg-gradient-to-br from-red-500/85 to-red-700/85 border-red-600;
 }
 
 
